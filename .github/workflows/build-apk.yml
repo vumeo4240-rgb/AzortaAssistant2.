@@ -27,8 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract source
-        run: unzip -o AzotaAIStudy-v1.1-Android-Source.zip
-
+        run: unzip -o AzotaAIStudy-v1.1
       - name: Build APK
         run: gradle assembleDebug
 
