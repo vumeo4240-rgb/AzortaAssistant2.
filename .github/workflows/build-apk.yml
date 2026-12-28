@@ -22,7 +22,7 @@ jobs:
           java-version: '17'
 
       - name: Extract source
-  run: unzip -o AzotaAIStudy-v1.2-Fixed-JVM17.zip
+       run: unzip -o AzotaAIStudy-v1.2-Fixed-JVM17.zip
         with:
           gradle-version: '8.9'
 
