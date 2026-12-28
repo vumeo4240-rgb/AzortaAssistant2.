@@ -21,8 +21,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
+      - name: Extract source
+  run: unzip -o AzotaAIStudy-v1.2-Fixed-JVM17.zip
         with:
           gradle-version: '8.9'
 
